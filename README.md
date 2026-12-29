@@ -7,7 +7,7 @@
 ---
 ## 🌐 About Me
 
-💾 An archive that keeps running despite all the errors.
+💾 A program that keeps running despite all the errors.
 
 🎓 Currently studying software development and expanding my knowledge of programming and network infrastructure.
 
